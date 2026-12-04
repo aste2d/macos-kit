@@ -17,7 +17,11 @@
 
 在 Karabiner-EventViewer 的 Frontmost Application 中查看目标窗口的 bundle identifier / file path。在 `config/karabiner-profile.json` 第一条复杂规则的 `frontmost_application_if` 中补充对应正则表达式；12 个 F 键的条件需要同步修改。安装后也可在 Karabiner 的 Complex Modifications 中直接编辑此规则。
 
-规则位于列表开头，优先于其他复杂修改。它在标准功能键模式关闭时输出 `fn+F1–F12`，避免后续媒体键转换；这遵循 [Karabiner 官方功能键说明](https://karabiner-elements.pqrs.org/docs/help/how-to/function-keys/)。
+Java 窗口使用配置档的 Function Keys 映射（F1 → F1 至 F12 → F12），按住功能键时可以再按另一个键，例如 Minecraft 的 F3 + F4。列表末尾的配套规则负责其他应用中的媒体键和 F3 → Fn。
+
+运行安装脚本会同时安装这两部分。手动导入时，请将配置档中的 `fn_function_keys` 合并到目标配置档，并启用规则文件中的首条应用规则和末尾的功能键规则。
+
+远程控制窗口仍由列表开头的规则处理，在标准功能键模式关闭时输出 `fn+F1–F12`，避免后续媒体键转换；这遵循 [Karabiner 官方功能键说明](https://karabiner-elements.pqrs.org/docs/help/how-to/function-keys/)。
 
 ## Chrome Remote Desktop
 

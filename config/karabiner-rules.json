@@ -58,6 +58,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -115,6 +125,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -172,6 +192,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -229,6 +259,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -286,6 +326,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -343,6 +393,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -400,6 +460,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -457,6 +527,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -514,6 +594,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -571,6 +661,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -628,6 +728,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         },
@@ -685,6 +795,16 @@
               "type": "variable_unless",
               "name": "system.use_fkeys_as_standard_function_keys",
               "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
             }
           ]
         }
@@ -1181,6 +1301,800 @@
                   "vendor_id": 7645,
                   "product_id": 10265
                 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "description": "[F1–F12] Java 中使用标准功能键长按，其他应用保留功能键映射",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f3",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "apple_vendor_top_case_key_code": "keyboard_fn"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f3",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "apple_vendor_top_case_key_code": "keyboard_fn"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f1",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "display_brightness_decrement"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f1",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "display_brightness_decrement",
+              "modifiers": [
+                "fn"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f2",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "display_brightness_increment"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f2",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "display_brightness_increment",
+              "modifiers": [
+                "fn"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f4",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "apple_vendor_keyboard_key_code": "spotlight"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f4",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "apple_vendor_keyboard_key_code": "spotlight",
+              "modifiers": [
+                "fn"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f5",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "dictation"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f5",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "dictation",
+              "modifiers": [
+                "fn"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f6",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "generic_desktop": "do_not_disturb"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f6",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "generic_desktop": "do_not_disturb",
+              "modifiers": [
+                "fn"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f7",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "rewind"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f7",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "rewind",
+              "modifiers": [
+                "fn"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f8",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "play_or_pause"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f8",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "play_or_pause",
+              "modifiers": [
+                "fn"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f9",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "fast_forward"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f9",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "fast_forward",
+              "modifiers": [
+                "fn"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f10",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "mute"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f10",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "mute",
+              "modifiers": [
+                "fn"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f11",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "volume_decrement"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f11",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "volume_decrement",
+              "modifiers": [
+                "fn"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f12",
+            "modifiers": {
+              "optional": [
+                "caps_lock",
+                "command",
+                "control",
+                "option",
+                "shift"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_unless",
+              "value": true
+            },
+            {
+              "type": "frontmost_application_unless",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "volume_increment"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "f12",
+            "modifiers": {
+              "mandatory": [
+                "fn"
+              ],
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "conditions": [
+            {
+              "name": "system.use_fkeys_as_standard_function_keys",
+              "type": "variable_if",
+              "value": true
+            }
+          ],
+          "to": [
+            {
+              "consumer_key_code": "volume_increment",
+              "modifiers": [
+                "fn"
               ]
             }
           ]

@@ -31,7 +31,7 @@ merge_domain() {
 if [[ "$1" == --apply ]]; then
   zsh "$kit/scripts/build-display-helper.zsh" "$state"
   config="$HOME/.config/karabiner/karabiner.json"
-  [[ ! -L "$HOME/.config/karabiner" && ! -L "$config" ]] || { print -u2 '配置使用了符号链接，请手动导入 config/karabiner-rules.json。'; exit 1; }
+  [[ ! -L "$HOME/.config/karabiner" && ! -L "$config" ]] || { print -u2 '配置使用了符号链接，请参照 docs/function-keys.md 手动合并功能键映射并导入 config/karabiner-rules.json。'; exit 1; }
   mkdir -p "${config:h}"
   if [[ -f "$config" ]]; then cp "$config" "$backup/karabiner.json"; fi
   zsh "$kit/scripts/install-profile.zsh" "$config" "$kit/config/karabiner-profile.json" "$work/karabiner.json"
