@@ -29,4 +29,4 @@ Java 窗口使用配置档的 Function Keys 映射（F1 → F1 至 F12 → F12�
 
 参考：[Google 官方 PWA 清单](https://remotedesktop.google.com/_/RemotingUi/manifest.json)、[Chromium 应用标识生成逻辑](https://github.com/chromium/chromium/blob/main/chrome/browser/web_applications/app_id_helpers.cc)。UU 远程应用标识为 `com.netease.uuremote`，来自[官方安装包](https://uuyc.163.com/download/)。
 
-Hyper+Z 或 Hyper+/ 发送系统听写键，需在系统设置中开启听写。
+Hyper+Z 或 Hyper+/ 发送系统听写键，按住时保持按下，松开时释放，支持系统对听写和 Siri 的短按、长按处理。需在系统设置中开启相应功能。

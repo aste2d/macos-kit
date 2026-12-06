@@ -291,13 +291,13 @@
     "keys": "Hyper+Z",
     "action": "听写",
     "source": "Karabiner",
-    "note": "发送系统听写键。"
+    "note": "短按听写，长按 Siri，遵循系统设置。"
   },
   {
     "keys": "Hyper+/",
     "action": "听写",
     "source": "Karabiner",
-    "note": "发送系统听写键。"
+    "note": "短按听写，长按 Siri，遵循系统设置。"
   },
   {
     "keys": "F1–F12",

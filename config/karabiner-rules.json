@@ -996,7 +996,7 @@
           "to": [
             {
               "consumer_key_code": "dictation",
-              "repeat": false
+              "repeat": true
             }
           ]
         },
@@ -1019,7 +1019,7 @@
           "to": [
             {
               "consumer_key_code": "dictation",
-              "repeat": false
+              "repeat": true
             }
           ]
         }
