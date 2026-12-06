@@ -67,7 +67,7 @@ mindmap
 | Hyper+S | 将所选区域的图片拷贝到剪贴板 | macOS |
 | Hyper+O | 打开隐私与安全的「安全性」区域 | Karabiner |
 | Hyper+Q | 检测显示器 | 显示器工具 |
-| Hyper+Z / Hyper+/ | 听写 | Karabiner |
+| Hyper+Z / Hyper+/ | 短按听写，长按 Siri | Karabiner |
 
 ### 入口、系统与当前对象
 
@@ -149,7 +149,7 @@ Clash Verge 可双击 `download-clash.command` 下载，也可在终端执行 `z
 
 **检测显示器**：按 Hyper+Q 后松开组合键，工具会打开系统“显示器”设置并执行“检测显示器”。需要辅助功能权限，目前支持简体中文和英文系统界面。
 
-**听写**：Hyper+Z 或 Hyper+/ 发送系统听写键，按住时保持按下，松开时释放，支持系统对听写和 Siri 的短按、长按处理。需在系统设置中开启相应功能。
+**听写**：Hyper+Z 或 Hyper+/ 短按启动听写，按住约 0.6 秒唤出 Siri。需在系统设置中开启相应功能。
 
 **滚动方向**由一条 Karabiner 规则反转已接管的非 Apple 设备发出的垂直滚动，适用于鼠标、轨迹球和会发送滚动事件的键盘等设备。Apple 设备、Mac 内置触控板及已收录的第三方触控板的滚动方向由 macOS 处理。其他触控板可在 Karabiner 的 Devices 中关闭事件修改。详见[设备滚动设置](docs/mouse-scroll.md)。
 

@@ -196,22 +196,6 @@
 				<string>standard</string>
 			</dict>
 		</dict>
-		<key>176</key>
-		<dict>
-			<key>enabled</key>
-			<true/>
-			<key>value</key>
-			<dict>
-				<key>parameters</key>
-				<array>
-					<integer>65535</integer>
-					<integer>123</integer>
-					<integer>2621440</integer>
-				</array>
-				<key>type</key>
-				<string>standard</string>
-			</dict>
-		</dict>
 		<key>18</key>
 		<dict>
 			<key>enabled</key>

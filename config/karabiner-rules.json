@@ -975,7 +975,7 @@
       ]
     },
     {
-      "description": "[System] Hyper+Z / Hyper+/ = 听写",
+      "description": "[System] Hyper+Z / Hyper+/ = 短按听写，长按 Siri",
       "manipulators": [
         {
           "type": "basic",
@@ -993,12 +993,25 @@
               ]
             }
           },
-          "to": [
+          "to_if_alone": [
             {
               "consumer_key_code": "dictation",
-              "repeat": true
+              "repeat": false
             }
-          ]
+          ],
+          "to_if_held_down": [
+            {
+              "software_function": {
+                "open_application": {
+                  "bundle_identifier": "com.apple.siri.launcher"
+                }
+              }
+            }
+          ],
+          "parameters": {
+            "basic.to_if_held_down_threshold_milliseconds": 600,
+            "basic.to_if_alone_timeout_milliseconds": 600
+          }
         },
         {
           "type": "basic",
@@ -1016,12 +1029,25 @@
               ]
             }
           },
-          "to": [
+          "to_if_alone": [
             {
               "consumer_key_code": "dictation",
-              "repeat": true
+              "repeat": false
             }
-          ]
+          ],
+          "to_if_held_down": [
+            {
+              "software_function": {
+                "open_application": {
+                  "bundle_identifier": "com.apple.siri.launcher"
+                }
+              }
+            }
+          ],
+          "parameters": {
+            "basic.to_if_held_down_threshold_milliseconds": 600,
+            "basic.to_if_alone_timeout_milliseconds": 600
+          }
         }
       ]
     },

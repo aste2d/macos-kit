@@ -289,15 +289,15 @@
   },
   {
     "keys": "Hyper+Z",
-    "action": "听写",
+    "action": "听写 / Siri",
     "source": "Karabiner",
-    "note": "短按听写，长按 Siri，遵循系统设置。"
+    "note": "短按启动听写，按住约 0.6 秒唤出 Siri。"
   },
   {
     "keys": "Hyper+/",
-    "action": "听写",
+    "action": "听写 / Siri",
     "source": "Karabiner",
-    "note": "短按听写，长按 Siri，遵循系统设置。"
+    "note": "短按启动听写，按住约 0.6 秒唤出 Siri。"
   },
   {
     "keys": "F1–F12",
