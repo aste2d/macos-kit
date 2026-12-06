@@ -665,9 +665,9 @@
 			<dict>
 				<key>parameters</key>
 				<array>
-					<integer>65535</integer>
-					<integer>79</integer>
-					<integer>0</integer>
+					<integer>115</integer>
+					<integer>1</integer>
+					<integer>655360</integer>
 				</array>
 				<key>type</key>
 				<string>standard</string>

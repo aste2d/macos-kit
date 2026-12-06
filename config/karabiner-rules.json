@@ -1121,7 +1121,7 @@
       ]
     },
     {
-      "description": "[System] Hyper+S / ⌥⇧S = 选区截图到剪贴板",
+      "description": "[System] Hyper+S = ⌥⇧S · 选区截图到剪贴板",
       "manipulators": [
         {
           "type": "basic",
@@ -1141,28 +1141,11 @@
           },
           "to": [
             {
-              "key_code": "f18",
-              "repeat": false
-            }
-          ]
-        },
-        {
-          "type": "basic",
-          "from": {
-            "key_code": "s",
-            "modifiers": {
-              "mandatory": [
+              "key_code": "s",
+              "modifiers": [
                 "option",
                 "shift"
               ],
-              "optional": [
-                "caps_lock"
-              ]
-            }
-          },
-          "to": [
-            {
-              "key_code": "f18",
               "repeat": false
             }
           ]
