@@ -148,7 +148,7 @@ Clash Verge 可双击 `download-clash.command` 下载，也可在终端执行 `z
 
 **功能键**：Java 和匹配的远程控制应用在前台时直接使用标准 F1–F12，Java 支持 F3 + F4 等长按组合键。其他应用使用默认功能键行为，遵循 macOS 的功能键设置。[功能键说明](docs/function-keys.md)。
 
-**Java 截图**：Java 窗口中按 Hyper+S 或 Option+Shift+S，在松开 S 后直接启动系统区域截图并复制到剪贴板。Caps Lock 的 Hyper 修饰键延后发送，避免截图时向游戏发送 Control 而触发下蹲。
+**区域截图**：Hyper+S 或 Option+Shift+S 通过 F18 调用 macOS 原生的“将所选区域拷贝到剪贴板”。Java 窗口中 Caps Lock 的 Hyper 修饰键延后发送，截图时避免向游戏发送 Control。F18 作为内部截图触发键。
 
 **智能简繁**：选中可编辑文字后按 Hyper+C。简体字较多时转繁体，繁体字较多时转简体；再次按下可反向转换。转换在本机完成。
 

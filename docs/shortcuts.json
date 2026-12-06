@@ -141,7 +141,7 @@
     "keys": "⌥⇧S",
     "action": "将所选区域拷贝到剪贴板",
     "source": "Karabiner",
-    "note": "映射到 Hyper+S"
+    "note": "通过 F18 触发 macOS 原生区域截图并复制到剪贴板。"
   },
   {
     "keys": "按住 Caps Lock",
@@ -213,7 +213,7 @@
     "keys": "Hyper+S",
     "action": "将所选区域的图片拷贝到剪贴板",
     "source": "macOS",
-    "note": ""
+    "note": "通过 F18 触发 macOS 原生区域截图并复制到剪贴板。"
   },
   {
     "keys": "⌥Tab",

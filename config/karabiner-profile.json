@@ -5,74 +5,8 @@
   "complex_modifications": {
     "rules": [
       {
-        "description": "[App] Java 截图避免触发 Control 下蹲",
+        "description": "[App] Java 中延后发送 Caps Lock 的 Hyper 修饰键",
         "manipulators": [
-          {
-            "type": "basic",
-            "conditions": [
-              {
-                "type": "frontmost_application_if",
-                "file_paths": [
-                  "/bin/java$"
-                ],
-                "bundle_identifiers": [
-                  "^net\\.java\\.openjdk\\.cmd$",
-                  "^org\\.lwjgl\\..*$"
-                ]
-              }
-            ],
-            "from": {
-              "key_code": "s",
-              "modifiers": {
-                "mandatory": [
-                  "command",
-                  "control",
-                  "option",
-                  "shift"
-                ],
-                "optional": [
-                  "caps_lock"
-                ]
-              }
-            },
-            "to_after_key_up": [
-              {
-                "shell_command": "/usr/sbin/screencapture -i -c"
-              }
-            ]
-          },
-          {
-            "type": "basic",
-            "conditions": [
-              {
-                "type": "frontmost_application_if",
-                "file_paths": [
-                  "/bin/java$"
-                ],
-                "bundle_identifiers": [
-                  "^net\\.java\\.openjdk\\.cmd$",
-                  "^org\\.lwjgl\\..*$"
-                ]
-              }
-            ],
-            "from": {
-              "key_code": "s",
-              "modifiers": {
-                "mandatory": [
-                  "option",
-                  "shift"
-                ],
-                "optional": [
-                  "caps_lock"
-                ]
-              }
-            },
-            "to_after_key_up": [
-              {
-                "shell_command": "/usr/sbin/screencapture -i -c"
-              }
-            ]
-          },
           {
             "from": {
               "key_code": "caps_lock",
@@ -1190,9 +1124,33 @@
         ]
       },
       {
-        "description": "[System] ⌥⇧S = Hyper+S · 选区截图到剪贴板",
+        "description": "[System] Hyper+S / ⌥⇧S = 选区截图到剪贴板",
         "manipulators": [
           {
+            "type": "basic",
+            "from": {
+              "key_code": "s",
+              "modifiers": {
+                "mandatory": [
+                  "command",
+                  "control",
+                  "option",
+                  "shift"
+                ],
+                "optional": [
+                  "caps_lock"
+                ]
+              }
+            },
+            "to": [
+              {
+                "key_code": "f18",
+                "repeat": false
+              }
+            ]
+          },
+          {
+            "type": "basic",
             "from": {
               "key_code": "s",
               "modifiers": {
@@ -1207,17 +1165,10 @@
             },
             "to": [
               {
-                "key_code": "s",
-                "modifiers": [
-                  "command",
-                  "control",
-                  "option",
-                  "shift"
-                ],
+                "key_code": "f18",
                 "repeat": false
               }
-            ],
-            "type": "basic"
+            ]
           }
         ]
       },
