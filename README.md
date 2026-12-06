@@ -66,7 +66,8 @@ mindmap
 | Hyper+R | 截屏和录制选项 | macOS |
 | Hyper+S | 将所选区域的图片拷贝到剪贴板 | macOS |
 | Hyper+O | 打开隐私与安全的「安全性」区域 | Karabiner |
-| Hyper+Z | 检测显示器 | 显示器工具 |
+| Hyper+Q | 检测显示器 | 显示器工具 |
+| Hyper+Z / Hyper+/ | 听写 | Karabiner |
 
 ### 入口、系统与当前对象
 
@@ -98,8 +99,6 @@ mindmap
 | ⇧⌘/ | 显示帮助菜单 | macOS |
 | Tab | 最小化窗口（按需启用） | 应用菜单 |
 | Command ↔ Option | 交换 Command 与 Option（Apple 键盘除外） | Karabiner |
-| F3 | Globe（Fn） | Karabiner |
-| F1–F12 | 标准功能键（Java / 远程应用前台） | Karabiner |
 
 完整列表支持[在线搜索](https://aste2d.github.io/macos-kit/快捷键.html)，下载后也可双击 `快捷键.html` 离线查看、筛选和打印。
 
@@ -116,7 +115,7 @@ Raycast v2 的系统与芯片要求见[官方说明](https://www.raycast.com/new
 
 1. 下载并安装下方所需软件。Hyper 快捷键需要 Karabiner-Elements；应用启动、窗口管理与剪贴板搜索需要对应系统版本的 Raycast。
 2. 显示器检测工具需要 Apple Command Line Tools。尚未安装时运行 `xcode-select --install`，按系统提示完成安装。
-3. 在整合包目录运行 `zsh setup.command --apply`，启用键盘与系统快捷键，同时将「系统设置 → 键盘 → 听写 → 快捷键」设为「关闭」。按应用提示授予所需权限；系统快捷键如未立即生效，注销后重新登录。
+3. 在整合包目录运行 `zsh setup.command --apply`，启用键盘与系统快捷键。按应用提示授予所需权限；系统快捷键如未立即生效，注销后重新登录。
 4. 按 [Raycast 快捷键表](docs/raycast.md) 绑定应用和命令。主快捷键为 ⌘Space。
 5. 解压 Smart Chinese，运行其中的 `install.command`。安装 Keka 和 Ghostty 后，可运行 `zsh setup.command --services` 启用对应的系统服务快捷键。
 
@@ -142,13 +141,15 @@ Clash Verge 可双击 `download-clash.command` 下载，也可在终端执行 `z
 
 按住 Caps Lock 或 Enter 即可组合 Hyper（⌃⌥⇧⌘）快捷键。轻点 Caps Lock 输出反引号，轻点 Enter 正常回车，同时按下两侧 Shift 切换大写锁定。
 
-**按键位置**：默认所有键盘交换左右 Command 与 Option；Apple 键盘作为例外，内置键盘及外接 Apple 键盘均保持原键位。F3 映射为 Globe（Fn），Print Screen 保持原功能；“将 F1–F12 用作标准功能键”设为 Off。键盘互换规则位于 Karabiner 的 Complex Modifications，可单独关闭。
+**按键位置**：默认所有键盘交换左右 Command 与 Option；Apple 键盘作为例外，内置键盘及外接 Apple 键盘均保持原键位。F1–F12 遵循 macOS 的功能键设置。键盘互换规则位于 Karabiner 的 Complex Modifications，可单独关闭。
 
-**应用内功能键**：Minecraft / Java、屏幕共享、Apple Remote Desktop，UU 远程、Chrome Remote Desktop（PWA），以及其他常见远程控制客户端在前台时，F1–F12 直接发送标准功能键（包括 F3）。Java 窗口支持按住一个功能键再按另一个键，例如 Minecraft 的 F3 + F4。离开这些应用后恢复媒体键和 F3 → Fn。[支持的应用与扩展方法](docs/function-keys.md)。
+**功能键**：Java 和匹配的远程控制应用在前台时直接使用标准 F1–F12，Java 支持 F3 + F4 等长按组合键。其他应用使用默认功能键行为，遵循 macOS 的功能键设置。[功能键说明](docs/function-keys.md)。
 
 **智能简繁**：选中可编辑文字后按 Hyper+C。简体字较多时转繁体，繁体字较多时转简体；再次按下可反向转换。转换在本机完成。
 
-**检测显示器**：按 Hyper+Z 后松开组合键，工具会打开系统“显示器”设置并执行“检测显示器”。需要辅助功能权限，目前支持简体中文和英文系统界面。
+**检测显示器**：按 Hyper+Q 后松开组合键，工具会打开系统“显示器”设置并执行“检测显示器”。需要辅助功能权限，目前支持简体中文和英文系统界面。
+
+**听写**：Hyper+Z 或 Hyper+/ 发送系统听写键，需在系统设置中开启听写。
 
 **滚动方向**由一条 Karabiner 规则反转已接管的非 Apple 设备发出的垂直滚动，适用于鼠标、轨迹球和会发送滚动事件的键盘等设备。Apple 设备、Mac 内置触控板及已收录的第三方触控板的滚动方向由 macOS 处理。其他触控板可在 Karabiner 的 Devices 中关闭事件修改。详见[设备滚动设置](docs/mouse-scroll.md)。
 

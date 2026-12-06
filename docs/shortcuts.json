@@ -276,7 +276,7 @@
     "note": "直达「安全性」区域，出现「仍要打开」时可手动点击。"
   },
   {
-    "keys": "Hyper+Z",
+    "keys": "Hyper+Q",
     "action": "检测显示器",
     "source": "显示器工具",
     "note": "松开组合键后打开显示器设置并执行检测；支持简体中文和英文系统界面。"
@@ -288,15 +288,21 @@
     "note": "默认交换；Apple 内置键盘及外接 Apple 键盘保持原位。"
   },
   {
-    "keys": "F3",
-    "action": "Globe（Fn）",
+    "keys": "Hyper+Z",
+    "action": "听写",
     "source": "Karabiner",
-    "note": "单按 F3；标准 F1–F12 模式关闭。Print Screen 保持原功能。"
+    "note": "发送系统听写键。"
+  },
+  {
+    "keys": "Hyper+/",
+    "action": "听写",
+    "source": "Karabiner",
+    "note": "发送系统听写键。"
   },
   {
     "keys": "F1–F12",
     "action": "标准功能键（Java / 远程控制）",
     "source": "Karabiner",
-    "note": "Java、UU 远程、Chrome Remote Desktop（PWA）及匹配的远程应用前台生效；包括 F3。其他应用保留原行为。"
+    "note": "Java 和匹配的远程控制应用前台生效。其他应用使用默认功能键行为。"
   }
 ]
