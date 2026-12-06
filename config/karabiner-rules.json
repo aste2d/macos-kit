@@ -2,6 +2,120 @@
   "title": "aste2d Hyper",
   "rules": [
     {
+      "description": "[App] Java 截图避免触发 Control 下蹲",
+      "manipulators": [
+        {
+          "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "from": {
+            "key_code": "s",
+            "modifiers": {
+              "mandatory": [
+                "command",
+                "control",
+                "option",
+                "shift"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to_after_key_up": [
+            {
+              "shell_command": "/usr/sbin/screencapture -i -c"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ],
+          "from": {
+            "key_code": "s",
+            "modifiers": {
+              "mandatory": [
+                "option",
+                "shift"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to_after_key_up": [
+            {
+              "shell_command": "/usr/sbin/screencapture -i -c"
+            }
+          ]
+        },
+        {
+          "from": {
+            "key_code": "caps_lock",
+            "modifiers": {
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "left_shift",
+              "modifiers": [
+                "command",
+                "control",
+                "option"
+              ],
+              "lazy": true
+            }
+          ],
+          "to_if_alone": [
+            {
+              "hold_down_milliseconds": 200,
+              "key_code": "grave_accent_and_tilde"
+            },
+            {
+              "key_code": "vk_none"
+            }
+          ],
+          "type": "basic",
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "file_paths": [
+                "/bin/java$"
+              ],
+              "bundle_identifiers": [
+                "^net\\.java\\.openjdk\\.cmd$",
+                "^org\\.lwjgl\\..*$"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "description": "[App] F1–F12 在 Java / 远程控制中使用标准功能键",
       "manipulators": [
         {
