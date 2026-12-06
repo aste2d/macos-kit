@@ -811,6 +811,27 @@
       ]
     },
     {
+      "description": "[System] Delete = Globe（Fn）",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "delete_forward",
+            "modifiers": {
+              "optional": [
+                "any"
+              ]
+            }
+          },
+          "to": [
+            {
+              "apple_vendor_top_case_key_code": "keyboard_fn"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "description": "[Media] Hyper+Space = 播放 / 暂停",
       "manipulators": [
         {

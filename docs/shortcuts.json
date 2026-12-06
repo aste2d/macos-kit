@@ -304,5 +304,11 @@
     "action": "标准功能键（Java / 远程控制）",
     "source": "Karabiner",
     "note": "Java 和匹配的远程控制应用前台生效。其他应用使用默认功能键行为。"
+  },
+  {
+    "keys": "Delete",
+    "action": "Globe（Fn）",
+    "source": "Karabiner",
+    "note": "仅在 macOS 中映射，支持按住后组合其他按键。对应 delete_forward。"
   }
 ]

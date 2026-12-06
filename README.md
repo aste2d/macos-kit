@@ -98,6 +98,7 @@ mindmap
 | Fn+⌃⌥→ | 向右切换桌面空间 | macOS |
 | ⇧⌘/ | 显示帮助菜单 | macOS |
 | Tab | 最小化窗口（按需启用） | 应用菜单 |
+| Delete | Globe（Fn），仅在 macOS 上映射 | Karabiner |
 | Command ↔ Option | 交换 Command 与 Option（Apple 键盘除外） | Karabiner |
 
 完整列表支持[在线搜索](https://aste2d.github.io/macos-kit/快捷键.html)，下载后也可双击 `快捷键.html` 离线查看、筛选和打印。
@@ -140,6 +141,8 @@ Clash Verge 可双击 `download-clash.command` 下载，也可在终端执行 `z
 ## 使用
 
 按住 Caps Lock 或 Enter 即可组合 Hyper（⌃⌥⇧⌘）快捷键。轻点 Caps Lock 输出反引号，轻点 Enter 正常回车，同时按下两侧 Shift 切换大写锁定。
+
+**Globe 键**：键盘固件中的 Delete（Karabiner 键码 `delete_forward`）在 macOS 中映射为 Globe/Fn，支持长按组合键。Backspace 使用 `delete_or_backspace`，两者各自独立。
 
 **按键位置**：默认所有键盘交换左右 Command 与 Option；Apple 键盘作为例外，内置键盘及外接 Apple 键盘均保持原键位。F1–F12 遵循 macOS 的功能键设置。键盘互换规则位于 Karabiner 的 Complex Modifications，可单独关闭。
 
