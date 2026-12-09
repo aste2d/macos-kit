@@ -1,8 +1,10 @@
 # aste2d · Mac 快速进入工作流整合包
 
-让新 Mac 快速进入工作流的一套常用工具与键盘配置。用 Hyper 控制媒体、管理窗口、截图和转换简繁文字，把常用操作集中到键盘上。
+[![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/6eBVR7hUPg) [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aste2d/macos-kit) [![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/aste2d)
 
 ![Hyper 键导航](assets/hyper-keyboard.png)
+
+让新 Mac 快速进入工作流的一套常用工具与键盘配置。用 Hyper 控制媒体、管理窗口、截图和转换简繁文字，把常用操作集中到键盘上。
 
 **[在线查找快捷键](https://aste2d.github.io/macos-kit/快捷键.html)** · [下载整合包](https://github.com/aste2d/macos-kit/releases/latest)
 
@@ -174,4 +176,4 @@ Clash Verge 可双击 `download-clash.command` 下载，也可在终端执行 `z
 
 [aste2d](https://github.com/aste2d/)
 
-喜欢这个项目？欢迎[请我喝杯咖啡](https://afdian.com/a/aste2d/plan)，支持后续维护。
+喜欢这个项目？欢迎[请我喝杯咖啡](https://ko-fi.com/aste2d)，支持后续维护。
